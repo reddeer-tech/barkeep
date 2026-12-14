@@ -6,12 +6,17 @@
         <description>Most recent updates for BarKeep</description>
     <language>en</language>
     <item>
-            <title>BarKeep 1.0.53</title>
-            <link>https://github.com/reddeer-tech/barkeep/releases/download/v1.0.53/BarKeep-1.0.53-macos.dmg</link>
-      <sparkle:version>83</sparkle:version>
-      <sparkle:shortVersionString>1.0.53</sparkle:shortVersionString>
+            <title>BarKeep 1.0.54</title>
+            <link>https://github.com/reddeer-tech/barkeep/releases/download/v1.0.54/BarKeep-1.0.54-macos.dmg</link>
+      <sparkle:version>84</sparkle:version>
+      <sparkle:shortVersionString>1.0.54</sparkle:shortVersionString>
             <description><![CDATA[
 <h1>What's New</h1>
+<h2>BarKeep 1.0.54</h2>
+<ul>
+<li>New: Type # when adding a reminder to pick one of your Reminders tags (BarKeep asks for Full Disk Access to read them)</li>
+<li>New: Your devices, where you pair your phone, is also in Settings &gt; Account</li>
+</ul>
 <h2>BarKeep 1.0.53</h2>
 <ul>
 <li>New: Use the arrow keys in the island's Reminders and Notes: Space ticks a reminder or shows a whole note, Enter opens it, ⌘⌫ deletes it</li>
@@ -573,12 +578,12 @@
 <li>Crash reports carry readable stack traces, so problems get fixed rather than guessed at.</li>
 </ul>
 ]]></description>
-            <pubDate>Mon, 14 Dec 2026 18:46:46 GMT</pubDate>
+            <pubDate>Mon, 14 Dec 2026 23:51:36 GMT</pubDate>
       <enclosure 
-                url="https://github.com/reddeer-tech/barkeep/releases/download/v1.0.53/BarKeep-1.0.53-macos.dmg" 
-                length="146084564" 
+                url="https://github.com/reddeer-tech/barkeep/releases/download/v1.0.54/BarKeep-1.0.54-macos.dmg" 
+                length="146130231" 
         type="application/octet-stream" 
-                sparkle:edSignature="RF2aPgqIQZvLCnI+6WWHJW6YUsL6T7HzZ6a9qr6Z5MHLGlb2oVM2bXM7LJHtlXAiOSAEjVdkq/sQBrS1wWQqDw==" />
+                sparkle:edSignature="kY+fon3wC7GX678KFCJDfrWzTAvTtk1vW4hfZJiGCDhLiA+KxRi92684JOB8+prSl/pXWX8Axmj6tQw4sB8xAg==" />
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
     </item>
   </channel>
