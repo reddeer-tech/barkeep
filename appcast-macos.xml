@@ -6,12 +6,20 @@
         <description>Most recent updates for BarKeep</description>
     <language>en</language>
     <item>
-            <title>BarKeep 1.0.48</title>
-            <link>https://github.com/reddeer-tech/barkeep/releases/download/v1.0.48/BarKeep-1.0.48-macos.dmg</link>
-      <sparkle:version>78</sparkle:version>
-      <sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
+            <title>BarKeep 1.0.50</title>
+            <link>https://github.com/reddeer-tech/barkeep/releases/download/v1.0.50/BarKeep-1.0.50-macos.dmg</link>
+      <sparkle:version>80</sparkle:version>
+      <sparkle:shortVersionString>1.0.50</sparkle:shortVersionString>
             <description><![CDATA[
 <h1>What's New</h1>
+<h2>BarKeep 1.0.50</h2>
+<ul>
+<li>New: Open a note in its own window, kept on top of your other windows until you unpin it</li>
+<li>New: In the island's Notes, Enter adds the note, Shift+Enter starts a new line, and the field grows as you type</li>
+<li>New: The phone app's new Calendar page shows this Mac's calendar, any day, with each event's notes and invitees</li>
+<li>Fix: A note you empty keeps its last text instead of being lost</li>
+<li>Fix: The arrow on a note in the island shows only when the note is cut off</li>
+</ul>
 <h2>BarKeep 1.0.48</h2>
 <ul>
 <li>New: BarKeep's widgets on your phone show this Mac's calendar and reminders</li>
@@ -547,12 +555,12 @@
 <li>Crash reports carry readable stack traces, so problems get fixed rather than guessed at.</li>
 </ul>
 ]]></description>
-            <pubDate>Mon, 14 Dec 2026 02:56:25 GMT</pubDate>
+            <pubDate>Mon, 14 Dec 2026 12:14:26 GMT</pubDate>
       <enclosure 
-                url="https://github.com/reddeer-tech/barkeep/releases/download/v1.0.48/BarKeep-1.0.48-macos.dmg" 
-                length="145797617" 
+                url="https://github.com/reddeer-tech/barkeep/releases/download/v1.0.50/BarKeep-1.0.50-macos.dmg" 
+                length="146029461" 
         type="application/octet-stream" 
-                sparkle:edSignature="Qonpy6XmEAjJxaA7aNA5HrRyAVwghRV3JHt3DmvsiVkVJBAU8yvpAmUA2BxY5sixkXqm41rufKkxBMN3aiYKCQ==" />
+                sparkle:edSignature="bhs/VcujsHe3oXy04LxxQ+CLHDUEehmysf0hnHFxiH2ee+DQEDl0/kakWO69ai+ZCcLMY/iJuDkny9nF470rCQ==" />
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
     </item>
   </channel>
