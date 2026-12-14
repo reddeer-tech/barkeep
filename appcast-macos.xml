@@ -6,12 +6,30 @@
         <description>Most recent updates for BarKeep</description>
     <language>en</language>
     <item>
-            <title>BarKeep 1.0.47</title>
-            <link>https://github.com/reddeer-tech/barkeep/releases/download/v1.0.47/BarKeep-1.0.47-macos.dmg</link>
-      <sparkle:version>77</sparkle:version>
-      <sparkle:shortVersionString>1.0.47</sparkle:shortVersionString>
+            <title>BarKeep 1.0.48</title>
+            <link>https://github.com/reddeer-tech/barkeep/releases/download/v1.0.48/BarKeep-1.0.48-macos.dmg</link>
+      <sparkle:version>78</sparkle:version>
+      <sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
             <description><![CDATA[
 <h1>What's New</h1>
+<h2>BarKeep 1.0.48</h2>
+<ul>
+<li>New: BarKeep's widgets on your phone show this Mac's calendar and reminders</li>
+<li>New: Let AI apps use your Mac for you, opening apps, clicking and typing, with a Stop button and a log of what they did</li>
+<li>New: AI apps can read and add to your calendar, reminders and notes in BarKeep, as you allow in Settings &gt; AI</li>
+<li>New: A message from your phone reaches your Claude Code chat while it works, and wakes a chat that is idle</li>
+<li>New: Drag your AI chat folders into your own order, and your phone shows the same order</li>
+<li>New: A Codex or Cursor step in a workflow can run on the Codex or Cursor account you pick</li>
+<li>Fix: BarKeep stays closed when you quit it, and Settings &gt; General lets you choose whether it reopens after a crash</li>
+<li>Fix: Icons no longer sit under the island on macOS 27.2.1</li>
+<li>Fix: Control Center closes right away after a meeting turns Focus on or off on macOS 27.2.1</li>
+<li>Fix: Diagrams in AI chats are sharp, and you can zoom in or open them larger</li>
+<li>Fix: An agent's screenshot no longer stops on macOS's screen capture question, confirm it once in Settings &gt; AI</li>
+<li>Fix: AI apps connect to BarKeep right away, even on a slow network</li>
+<li>Fix: Other players could sometimes not join a nearby game you started</li>
+<li>Fix: BarKeep no longer plays a sound when you lock or unlock your Mac</li>
+<li>Bug fixes</li>
+</ul>
 <h2>BarKeep 1.0.47</h2>
 <ul>
 <li>New: Your Claude Code chats can send you summaries and ask you questions, and you answer on your Mac or your phone</li>
@@ -529,12 +547,12 @@
 <li>Crash reports carry readable stack traces, so problems get fixed rather than guessed at.</li>
 </ul>
 ]]></description>
-            <pubDate>Fri, 04 Dec 2026 15:55:24 GMT</pubDate>
+            <pubDate>Mon, 14 Dec 2026 02:56:25 GMT</pubDate>
       <enclosure 
-                url="https://github.com/reddeer-tech/barkeep/releases/download/v1.0.47/BarKeep-1.0.47-macos.dmg" 
-                length="142051551" 
+                url="https://github.com/reddeer-tech/barkeep/releases/download/v1.0.48/BarKeep-1.0.48-macos.dmg" 
+                length="145797617" 
         type="application/octet-stream" 
-                sparkle:edSignature="4JxGRka+MTA7WVOyuOuKSjh0lr5OKoQf1NPi/g/oSSDQT00VnY1JxtDMm04Wga4HGuR7pQzjdeoyYa8M22NTDA==" />
+                sparkle:edSignature="Qonpy6XmEAjJxaA7aNA5HrRyAVwghRV3JHt3DmvsiVkVJBAU8yvpAmUA2BxY5sixkXqm41rufKkxBMN3aiYKCQ==" />
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
     </item>
   </channel>
