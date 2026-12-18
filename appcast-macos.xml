@@ -6,12 +6,17 @@
         <description>Most recent updates for BarKeep</description>
     <language>en</language>
     <item>
-            <title>BarKeep 1.0.54</title>
-            <link>https://github.com/reddeer-tech/barkeep/releases/download/v1.0.54/BarKeep-1.0.54-macos.dmg</link>
-      <sparkle:version>84</sparkle:version>
-      <sparkle:shortVersionString>1.0.54</sparkle:shortVersionString>
+            <title>BarKeep 1.0.56</title>
+            <link>https://github.com/reddeer-tech/barkeep/releases/download/v1.0.56/BarKeep-1.0.56-macos.dmg</link>
+      <sparkle:version>86</sparkle:version>
+      <sparkle:shortVersionString>1.0.56</sparkle:shortVersionString>
             <description><![CDATA[
 <h1>What's New</h1>
+<h2>BarKeep 1.0.56</h2>
+<ul>
+<li>New: Summaries and questions from your AI chats are on by default</li>
+<li>Bug fixes</li>
+</ul>
 <h2>BarKeep 1.0.54</h2>
 <ul>
 <li>New: Type # when adding a reminder to pick one of your Reminders tags (BarKeep asks for Full Disk Access to read them)</li>
@@ -578,12 +583,12 @@
 <li>Crash reports carry readable stack traces, so problems get fixed rather than guessed at.</li>
 </ul>
 ]]></description>
-            <pubDate>Mon, 14 Dec 2026 23:51:36 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 08:17:38 GMT</pubDate>
       <enclosure 
-                url="https://github.com/reddeer-tech/barkeep/releases/download/v1.0.54/BarKeep-1.0.54-macos.dmg" 
-                length="146130231" 
+                url="https://github.com/reddeer-tech/barkeep/releases/download/v1.0.56/BarKeep-1.0.56-macos.dmg" 
+                length="146202782" 
         type="application/octet-stream" 
-                sparkle:edSignature="kY+fon3wC7GX678KFCJDfrWzTAvTtk1vW4hfZJiGCDhLiA+KxRi92684JOB8+prSl/pXWX8Axmj6tQw4sB8xAg==" />
+                sparkle:edSignature="1lpipSyAVcF8E/tFsVlhe9Q7mYYKPw4E3H9/kdszFboxnjBpDKbUtLsKw7rsDJjlo695Yyjdt92Dd7kd+UxaBQ==" />
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
     </item>
   </channel>
