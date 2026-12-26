@@ -6,12 +6,20 @@
         <description>Most recent updates for BarKeep</description>
     <language>en</language>
     <item>
-            <title>BarKeep 1.1.5</title>
-            <link>https://github.com/reddeer-tech/barkeep/releases/download/v1.1.5/BarKeep-1.1.5-macos.dmg</link>
-      <sparkle:version>93</sparkle:version>
-      <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+            <title>BarKeep 1.1.6</title>
+            <link>https://github.com/reddeer-tech/barkeep/releases/download/v1.1.6/BarKeep-1.1.6-macos.dmg</link>
+      <sparkle:version>94</sparkle:version>
+      <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
             <description><![CDATA[
 <h1>What's New</h1>
+<h2>BarKeep 1.1.6</h2>
+<ul>
+<li>New: Your phone tells you when a chat on your Mac has a question, a summary or a reply while you are away, and stays quiet while you are at your Mac</li>
+<li>New: Diagrams in a chat's summaries show as pictures on your phone</li>
+<li>Fix: A message or an answer from your phone no longer closes a chat that is open on your Mac</li>
+<li>Fix: Messages from your phone no longer disappear and come back</li>
+<li>Bug fixes</li>
+</ul>
 <h2>BarKeep 1.1.5</h2>
 <ul>
 <li>Fix: Hidden icons stay hidden when you switch between apps</li>
@@ -633,12 +641,12 @@
 <li>Crash reports carry readable stack traces, so problems get fixed rather than guessed at.</li>
 </ul>
 ]]></description>
-            <pubDate>Sat, 26 Dec 2026 01:49:05 GMT</pubDate>
+            <pubDate>Sat, 26 Dec 2026 19:07:10 GMT</pubDate>
       <enclosure 
-                url="https://github.com/reddeer-tech/barkeep/releases/download/v1.1.5/BarKeep-1.1.5-macos.dmg" 
-                length="147614716" 
+                url="https://github.com/reddeer-tech/barkeep/releases/download/v1.1.6/BarKeep-1.1.6-macos.dmg" 
+                length="147635483" 
         type="application/octet-stream" 
-                sparkle:edSignature="XWv8moFyDemN7fkIcreEodgaMhdJ8QbLzx4n1Moxt4svDzZwUq11pi6Mbxo7fqigVKIYMWHqNwg2MAwLiZIuBQ==" />
+                sparkle:edSignature="syEIrmstZJivgn4ZB6eycsfrhqzPFRAhqzOMzi/XVTwU0Ojn3Er8dbSqb/nrhfha7CXIU6wWtmBojt1Hd42eCA==" />
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
     </item>
   </channel>
